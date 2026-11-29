@@ -61,6 +61,8 @@ The Versio platform is a line of stereo DSP modules with interchangeable firmwar
 | The Archivist | Detuned Transmissions (jhockman) | Granular and tape memory looper with tape emulation, sound capture, and granular processing | - | [GitHub / Download / Manual](https://github.com/jhockman/the-archivist) |
 | Iterum Versio | Alessandro Capano | Clockable stereo delay with multiple routing options, reverse, and freeze | - | [GitHub](https://github.com/alexain/iterum-versio) |
 | Smack Versio | Tim Cox | Live loop capture with slice reordering and per-slice glitch effects. Experimental: not yet tested on hardware | - | [GitHub](https://github.com/timncox/smack-versio) |
+| Vitta Versio | Digital Hiss | Tape delay and spring reverb inspired by the Space Echo | - | [Gumroad](https://digitalhiss.gumroad.com/l/vittaversio) |
+| Cohortis Versio | Digital Hiss | BBD delay with phaser and plate reverb | - | [Gumroad](https://digitalhiss.gumroad.com/l/cohortisversio) |
 
 ### Synthesis and Sequencing
 | Firmware | Developer | Description | Last updated | Links |
@@ -73,6 +75,7 @@ The Versio platform is a line of stereo DSP modules with interchangeable firmwar
 | Firmware | Developer | Description | Last updated | Links |
 |----------|-----------|-------------|--------------|--------|
 | Stray Drum | Jasmine & Olive Trees | Drum synthesis firmware | - | [Official Site](https://jasmineandolivetrees.com/pages/stray-drum-versio-firmware) |
+| Tremor Versio | Digital Hiss | Kick generator and sidechain compressor | - | [Gumroad](https://digitalhiss.gumroad.com/l/tremorversio) |
 
 ## Installation Guide
 1. Download the desired firmware file (`.bin` format)
